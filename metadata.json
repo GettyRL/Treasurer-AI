@@ -1,0 +1,8 @@
+{
+  "name": "Treasurer.ai",
+  "description": "The Autonomous Liquidity Agent - A self-driving treasury platform for forecasting, optimizing cash, and scenario planning using Gemini.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
